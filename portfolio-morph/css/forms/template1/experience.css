@@ -1,0 +1,101 @@
+/* ==========================================================================
+   Portfolio Morph — Experience Form Styles (Light & Dark Adaptive)
+   ========================================================================== */
+
+.experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.experience-item-form {
+    background-color: var(--bg-page);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    padding-top: 22px;
+    position: relative;
+    transition: border-color var(--transition-fast);
+}
+
+.experience-item-form:hover {
+    border-color: var(--border-strong);
+}
+
+.experience-item-form .form-group {
+    margin-bottom: 12px;
+}
+
+.delete-experience-item-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: transparent;
+    border: none;
+    font-size: 1.25rem;
+    line-height: 1;
+    color: var(--text-muted);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.delete-experience-item-btn:hover {
+    background: var(--danger-soft);
+    color: var(--danger);
+}
+
+.date-range-group {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.date-range-group .form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.present-checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.present-checkbox-group label {
+    margin-bottom: 0;
+    font-weight: 500;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.present-checkbox-group input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--accent);
+    cursor: pointer;
+}
+
+.point-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.point-item-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.point-item-form input {
+    flex-grow: 1;
+    width: 0;
+}

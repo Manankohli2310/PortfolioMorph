@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Morph — Choose Your Template</title>
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <script src="js/theme.js"></script>
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="ambient-bg" aria-hidden="true"></div>
+
+    <header class="main-header">
+        <!-- Dynamically populated by js/main.js -->
+    </header>
+
+    <main class="templates-page">
+        <section class="page-header">
+            <span class="eyebrow-pill">
+                <span class="pulse-dot"></span>
+                Portfolio Morph
+            </span>
+            <h1>Choose Your Template</h1>
+            <p>Select a style and preview its light or dark variation before opening the live editor.</p>
+        </section>
+
+        <div class="theme-selector-container">
+            <span class="selector-label">Template Preview</span>
+            <div class="toggle-group" id="global-theme-controls" role="group" aria-label="Template preview theme">
+                <button type="button" class="control-btn" data-theme="light">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+                    <span>Light</span>
+                </button>
+                <button type="button" class="control-btn" data-theme="dark">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    <span>Dark</span>
+                </button>
+            </div>
+        </div>
+
+        <section class="template-grid" aria-label="Portfolio templates">
+            <!-- Template 1 — Active Card -->
+            <article class="template-card template-card-active" data-template-id="template1">
+                <div class="card-browser-bar" aria-hidden="true">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="browser-url">modern-minimalist.preview</span>
+                </div>
+                <div class="card-preview-container">
+                    <img src="portfolio-morph/assets/images/previews/template1-light.png" class="card-preview-image" data-theme-img="light" alt="Modern Minimalist Light Theme">
+                    <img src="portfolio-morph/assets/images/previews/template1-dark.png" class="card-preview-image" data-theme-img="dark" alt="Modern Minimalist Dark Theme">
+                </div>
+                <div class="template-info">
+                    <div class="template-title-row">
+                        <h3>Modern Minimalist</h3>
+                        <span class="template-badge live">Available</span>
+                    </div>
+                    <p>A clean, elegant, and straightforward design focusing on your projects, experience, and skills.</p>
+                    <div class="template-meta">
+                        <span>Responsive</span>
+                        <span>Light &amp; Dark</span>
+                        <span>ZIP Ready</span>
+                    </div>
+                    <a href="portfolio-morph/builder.html" class="select-template-btn">
+                        <span>Customize Template</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Coming Soon Card -->
+            <article class="template-card template-card-soon">
+                <div class="card-browser-bar" aria-hidden="true">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="browser-url">creative-bold.preview</span>
+                </div>
+                <div class="card-preview-container">
+                    <div class="card-preview-placeholder">
+                        <div class="placeholder-art" aria-hidden="true">
+                            <span class="ph-block ph-lg"></span>
+                            <div class="ph-row">
+                                <span class="ph-block ph-sm"></span>
+                                <span class="ph-block ph-sm"></span>
+                            </div>
+                        </div>
+                        <span class="placeholder-label">Coming Soon</span>
+                    </div>
+                </div>
+                <div class="template-info">
+                    <div class="template-title-row">
+                        <h3>Creative Bold</h3>
+                        <span class="template-badge soon">Upcoming</span>
+                    </div>
+                    <p>A vibrant and visually striking layout tailored for designers, illustrators, and creative developers.</p>
+                    <div class="template-meta">
+                        <span>Editorial Grid</span>
+                        <span>Motion Ready</span>
+                    </div>
+                    <span class="select-template-btn disabled" aria-disabled="true">Coming Soon</span>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>&copy; Portfolio Morph &middot; Manan Kohli. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

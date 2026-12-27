@@ -1,0 +1,51 @@
+/* ==========================================================================
+   Portfolio Morph — Projects Form Styles (Light & Dark Adaptive)
+   ========================================================================== */
+
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.project-item-form {
+    background-color: var(--bg-page);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    padding-top: 22px;
+    position: relative;
+    transition: border-color var(--transition-fast);
+}
+
+.project-item-form:hover {
+    border-color: var(--border-strong);
+}
+
+.project-item-form .form-group {
+    margin-bottom: 12px;
+}
+
+.delete-project-item-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: transparent;
+    border: none;
+    font-size: 1.25rem;
+    line-height: 1;
+    color: var(--text-muted);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.delete-project-item-btn:hover {
+    background: var(--danger-soft);
+    color: var(--danger);
+}

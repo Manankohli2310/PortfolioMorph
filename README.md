@@ -1,15 +1,6 @@
 <div align="center">
   <h1>🚀 Portfolio Morph</h1>
   <p><strong>Shape your site with Portfolio Morph — Pick a refined template, customize every section live, and export clean code ready to publish anywhere.</strong></p>
-
-  <p>
-    <a href="https://portfoliomorph.netlify.app/">
-      <img src="https://img.shields.io/badge/Live_Demo10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
-    </a>
-    <a href="https://github.com/Manankohli2310/PortfolioMorph">
-      <img src="https://img.shields.io/badge/Source_Code181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo" />
-    </a>
-  </p>
 </div>
 
 ---

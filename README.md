@@ -25,7 +25,7 @@
 ## 🖥️ UI Showcase
 
 ### 1. Landing Page
-A clean, engaging entry point highlighting core capabilities—Live Preview, Light & Dark Themes, and ZIP Code Export—with quick access via **Get Started** or **Try as Guest**.
+A clean, engaging entry point highlighting core capabilities-Live Preview, Light & Dark Themes, and ZIP Code Export-with quick access via **Get Started** or **Try as Guest**.
 
 <p align="center">
   <img src="portfolio-morph/assets/MainPage.png" alt="Portfolio Morph Landing Page" width="100%" />
@@ -43,7 +43,7 @@ Browse available portfolio designs and preview their Light and Dark variations b
 ---
 
 ### 3. Live Portfolio Editor
-Customize every detail of your site in real time—from the navbar title and hero text to uploading your profile photo and resume—with instant visual feedback.
+Customize every detail of your site in real time-from the navbar title and hero text to uploading your profile photo and resume-with instant visual feedback.
 
 <p align="center">
   <img src="portfolio-morph/assets/EditTemplate.png" alt="Portfolio Morph Live Editor" width="100%" />
